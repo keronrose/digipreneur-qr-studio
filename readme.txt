@@ -1,9 +1,10 @@
 === Digipreneur QR Studio ===
-Contributors: digipreneur
+Contributors: keronrose
 Tags: qr code, dynamic qr code, short links, analytics, marketing
 Requires at least: 6.4
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Tested up to: 7.1
+Stable tag: 1.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -26,6 +27,9 @@ See README.md in the plugin for setup, measurement and privacy details.
 Upload the ZIP in Plugins > Add New Plugin > Upload Plugin, then activate. Open QR Studio. Use working pretty permalinks and exclude /go/* from all page/CDN caches before distributing codes.
 
 == Changelog ==
+= 1.2.1 =
+Improve database query preparation and redirect handling. Add WordPress compatibility metadata.
+
 = 1.2.0 =
 Add 7-day, 30-day and lifetime analytics, individual QR reports, code rankings, hour and operating system breakdowns, and trend CSV exports. Keep new aggregate statistics for lifetime reporting.
 

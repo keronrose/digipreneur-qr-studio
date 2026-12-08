@@ -79,4 +79,4 @@ The QR encoder is Project Nayuki's QR Code generator, bundled locally under its 
 - Encoder: https://www.nayuki.io/page/qr-code-generator-library
 - Redirect behavior reference: https://developer.wordpress.org/reference/functions/wp_redirect/
 
-Plugin code: GPL-2.0-or-later. Version 1.2.0. Requires WordPress 6.4+ and PHP 7.4+. Current desktop/mobile browsers with JavaScript and Canvas are required for the admin generator. No build step or Composer/npm installation is needed on your website.
+Plugin code: GPL-2.0-or-later. Version 1.2.1. Requires WordPress 6.4+ and PHP 7.4+. Current desktop/mobile browsers with JavaScript and Canvas are required for the admin generator. No build step or Composer/npm installation is needed on your website.
