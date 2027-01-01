@@ -80,3 +80,9 @@ The QR encoder is Project Nayuki's QR Code generator, bundled locally under its 
 - Redirect behavior reference: https://developer.wordpress.org/reference/functions/wp_redirect/
 
 Plugin code: GPL-2.0-or-later. Version 1.2.1. Requires WordPress 6.4+ and PHP 7.4+. Current desktop/mobile browsers with JavaScript and Canvas are required for the admin generator. No build step or Composer/npm installation is needed on your website.
+
+## Try this walkthrough
+
+Scan a printed dynamic code, change its destination and scan the same print again. Verify both destinations and compare the reporting periods. A repeat scan can come from the same person.
+
+[More projects by Keron Rose](https://github.com/keronrose/keronrose) · [Digipreneur Network](https://github.com/keronrose/digipreneur-portfolio) · [Luna product tour](https://github.com/keronrose/luna)
