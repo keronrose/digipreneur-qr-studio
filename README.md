@@ -1,3 +1,5 @@
+![QR Studio](portfolio-cover.jpg)
+
 # Digipreneur QR Studio
 
 Create branded PNG and SVG QR codes inside WordPress. Choose dynamic codes to change destinations after printing and report on visits, or static codes to link directly.
